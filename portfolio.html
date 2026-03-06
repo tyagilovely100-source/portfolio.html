@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loveneesh Tyagi | Cinematic Video Editor</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== GLOBAL ===== */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+overflow-x:hidden;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+font-size:42px;
+margin-bottom:50px;
+text-align:center;
+}
+
+/* ===== HERO ===== */
+.hero{
+height:100vh;
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow:hidden;
+}
+
+.hero-bg{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+filter:brightness(0.4);
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,rgba(0,0,0,0.8),rgba(0,0,0,0.9));
+z-index:-1;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:800;
+background:linear-gradient(90deg,#ff004f,#00f2ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+font-size:22px;
+color:#ccc;
+}
+
+.btn{
+margin-top:30px;
+display:inline-block;
+padding:15px 40px;
+background:linear-gradient(90deg,#ff004f,#00f2ff);
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:0.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* ===== STATS ===== */
+.stats{
+display:flex;
+justify-content:center;
+gap:50px;
+margin-top:50px;
+flex-wrap:wrap;
+}
+
+.stat-box{
+background:rgba(255,255,255,0.05);
+padding:30px 40px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+transition:0.4s;
+}
+
+.stat-box:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(0,242,255,0.5);
+}
+
+.stat-box h3{
+font-size:34px;
+color:#00f2ff;
+}
+
+.stat-box p{
+color:#aaa;
+}
+
+/* ===== ABOUT ===== */
+.about{
+display:flex;
+align-items:center;
+gap:70px;
+flex-wrap:wrap;
+}
+
+.about img{
+width:350px;
+border-radius:25px;
+box-shadow:0 0 40px rgba(255,0,79,0.6);
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text h2{
+text-align:left;
+}
+
+.about-text p{
+color:#ccc;
+line-height:1.8;
+font-size:17px;
+}
+
+.channel-btn{
+margin-top:25px;
+display:inline-block;
+padding:12px 30px;
+background:#ff004f;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:0.3s;
+}
+
+.channel-btn:hover{
+background:#00f2ff;
+color:black;
+}
+
+/* ===== SOFTWARE SECTION ===== */
+.software{
+background:#111;
+}
+
+.software-grid{
+display:flex;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.software-card{
+background:rgba(255,255,255,0.05);
+padding:40px;
+border-radius:20px;
+width:280px;
+text-align:center;
+border:1px solid rgba(255,255,255,0.1);
+transition:0.4s;
+}
+
+.software-card:hover{
+transform:scale(1.08);
+box-shadow:0 0 30px rgba(255,0,79,0.5);
+}
+
+.software-card h3{
+font-size:24px;
+margin-bottom:15px;
+}
+
+.software-card p{
+color:#bbb;
+}
+
+/* ===== PORTFOLIO ===== */
+.video-grid{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.video-card{
+width:300px;
+aspect-ratio:9/16;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 0 30px rgba(255,0,79,0.4);
+transition:0.4s;
+background:black;
+}
+
+.video-card:hover{
+transform:scale(1.05);
+}
+
+.video-card video{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* ===== CONTACT ===== */
+.contact{
+text-align:center;
+background:#0a0a0a;
+}
+
+.contact p{
+color:#aaa;
+margin:10px 0;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+color:#666;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+.hero h1{
+font-size:40px;
+}
+.about{
+flex-direction:column;
+}
+.video-card{
+width:220px;
+}
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<img src="c:\Users\NITIN\Documents\Lovenish\editing\d3a1514ad573135b01717dd0d1253bdd.jpg" class="hero-bg">
+<div class="overlay"></div>
+
+<div>
+<h1>Loveneesh Tyagi</h1>
+<p>50K+ Subscribers • 28M+ YouTube Views</p>
+<a href="#portfolio" class="btn">View My Work</a>
+
+<div class="stats">
+<div class="stat-box">
+<h3>50K+</h3>
+<p>YouTube Subscribers</p>
+</div>
+<div class="stat-box">
+<h3>28M+</h3>
+<p>YouTube Views</p>
+</div>
+<div class="stat-box">
+<h3>3.8K+</h3>
+<p>Instagram Followers</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+<img src="c:\Users\NITIN\Documents\Lovenish\editing\about.jpg">
+<div class="about-text">
+<h2>About Me</h2>
+<p>
+I’m a cinematic football video editor and YouTube creator.
+With over 50K+ subscribers and 28M+ YouTube views,
+I specialize in dramatic storytelling, smooth transitions,
+high-impact edits and professional color grading.
+</p>
+
+<a href="https://youtube.com/@loveftbl?si=KhBr1WWnWm5VLSM8" target="_blank" class="channel-btn">
+Visit My YouTube Channel
+</a>
+</div>
+</section>
+
+<!-- SOFTWARE -->
+<section class="software">
+<h2>Software I Use</h2>
+
+<div class="software-grid">
+
+<div class="software-card">
+<h3>DaVinci Resolve</h3>
+<p>Professional cinematic color grading, advanced transitions,
+motion graphics and high-end sound design workflow.</p>
+</div>
+
+<div class="software-card">
+<h3>CapCut</h3>
+<p>Fast-paced viral Shorts, Instagram reels, trending effects
+and optimized short-form editing.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+<h2>Featured Edits</h2>
+
+<div class="video-grid">
+
+<div class="video-card">
+<video controls autoplay muted loop>
+<source src="c:\Users\NITIN\Downloads\2c419c92d6b419ac7ed739549db6d4b9_720w.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="video-card">
+<video controls autoplay muted loop>
+<source src="c:\Users\NITIN\Downloads\4a774a29e360f7b40164d67fdac511c8_720w.mp4" type="video/mp4">
+</video>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+<h2>Let’s Work Together</h2>
+<p>Email: tyagilovenish9@gmail.com</p>
+<p>Phone: +91 8219943935</p>
+</section>
+
+<footer>
+© 2026 Loveneesh Tyagi | Cinematic Video Editor
+</footer>
+
+</body>
+</html>
